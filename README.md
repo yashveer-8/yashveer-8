@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Yashveer! 👋
 
-<!--
-**yashveer-8/yashveer-8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student  
+💻 Interested in Python Development, Artificial Intelligence and Machine Learning.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🌱 Currently learning Data Structures & Algorithms.
+- 🐍 Building my programming foundation with Python.
+- 🤖 Exploring the world of AI and Machine Learning.
+- 🎯 Working towards becoming an AI/ML Engineer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills & Technologies
+- **Languages:** Python, HTML, CSS
+- **Database:** SQLite
+- **Tools:** VS Code, Git, GitHub
+- **Currently Learning:** DSA, NumPy, Pandas
+
+## 📌 Projects
+- **SmartStocks** – A Python-based inventory and stock management application.
+
+## 🎯 2027 Goals
+- Strengthen Python and DSA.
+- Learn Data Science fundamentals.
+- Build practical AI/ML projects.
+- Contribute to GitHub consistently.
+
+## 📫 Connect With Me
+- GitHub: [@yashveer-8](https://github.com/yashveer-8)
+
+---
+⭐ *Learning, building, and improving every day.*
